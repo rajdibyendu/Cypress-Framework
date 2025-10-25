@@ -1,0 +1,22 @@
+{
+  "name": "cypressframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test1": "npx cypress run --spec cypress/e2e/Tests/demo.cy.js --headed --browser chrome",
+    "test2": "npx cypress run --spec cypress/e2e/Tests/demo.cy.js --headed --browser chrome",
+    "test3": "run-p test1 test2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^12.17.4",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.0.0",
+    "mochawesome-report-generator": "^6.3.0",
+    "npm-run-all": "^4.1.5"
+  }
+}
